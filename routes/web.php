@@ -7,11 +7,11 @@ use App\Http\Controllers\CategoriasController;
 use App\Http\Controllers\ProductosController;
 use App\Http\Controllers\ClientesController;
 use App\Http\Controllers\VentasController;
-use App\Http\Controllers\InicioController;
 
-Route::get('/', function () {
-    return view('modulos.users.Ingresar');
-})->name('Ingresar'); 
+use App\Http\Controllers\AlmacenesController;
+use App\Http\Controllers\RepuestosController;
+
+Route::redirect('/', '/login');
 
 
 
